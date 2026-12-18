@@ -1,0 +1,9 @@
+# build output
+*.o
+*.out
+diary
+diary.exe
+
+# runtime data file created by the program
+phone.dat
+temp.dat
